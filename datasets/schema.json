@@ -1,0 +1,87 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "FarsGuard data schemas",
+  "description": "Schemas for the two JSON formats FarsGuard consumes: custom wordlists (input to the lexicon) and labeled evaluation datasets (input to the accuracy harness). No dataset file ships in this repository; see datasets/README.md.",
+  "definitions": {
+    "severity": {
+      "type": "string",
+      "enum": ["NONE", "LOW", "MEDIUM", "HIGH", "CRITICAL"],
+      "description": "Configured moderation severity (case-insensitive at load time)."
+    },
+    "matchMode": {
+      "type": "string",
+      "enum": ["EXACT", "STEM", "SUBSTRING"],
+      "description": "EXACT enforces word boundaries plus common Persian/English clitics; STEM requires a word start but accepts any continuation; SUBSTRING is a raw substring match."
+    },
+    "wordlistEntry": {
+      "type": "object",
+      "required": ["term"],
+      "additionalProperties": false,
+      "properties": {
+        "term": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100,
+          "description": "The word or phrase. ZWNJ inside a term makes the loader index both the joined form (ZWNJ removed) and the spaced form (ZWNJ replaced by a space)."
+        },
+        "category": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40,
+          "default": "custom"
+        },
+        "severity": {
+          "$ref": "#/definitions/severity",
+          "default": "MEDIUM"
+        },
+        "match_mode": {
+          "$ref": "#/definitions/matchMode",
+          "default": "EXACT"
+        },
+        "enabled": {
+          "type": "boolean",
+          "default": true
+        }
+      }
+    },
+    "wordlistFile": {
+      "type": "object",
+      "required": ["entries"],
+      "additionalProperties": true,
+      "properties": {
+        "name": { "type": "string" },
+        "description": { "type": "string" },
+        "entries": {
+          "type": "array",
+          "items": { "$ref": "#/definitions/wordlistEntry" }
+        }
+      }
+    },
+    "labeledSample": {
+      "type": "object",
+      "required": ["text", "label"],
+      "additionalProperties": true,
+      "properties": {
+        "text": {
+          "type": "string",
+          "description": "The message text to analyze (any script; Persian/Arabic-script/English supported)."
+        },
+        "label": {
+          "type": "integer",
+          "enum": [0, 1],
+          "description": "1 = the message should be flagged by an ideal moderator; 0 = should not be flagged."
+        },
+        "note": {
+          "type": "string",
+          "description": "Free-form annotation, e.g. why the sample exists (false-positive trap, quoted usage, ...)."
+        }
+      }
+    },
+    "labeledDataset": {
+      "type": "array",
+      "items": { "$ref": "#/definitions/labeledSample" }
+    }
+  },
+  "wordlist": { "$ref": "#/definitions/wordlistFile" },
+  "labeledDataset": { "$ref": "#/definitions/labeledDataset" }
+}

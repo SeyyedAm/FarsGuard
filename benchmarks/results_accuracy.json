@@ -1,0 +1,217 @@
+{
+  "dataset": {
+    "file": "benchmarks/eval_synthetic.jsonl",
+    "samples": 69,
+    "positives": 39,
+    "synthetic": true
+  },
+  "profiles": [
+    {
+      "profile": "LOW",
+      "tp": 22,
+      "fp": 0,
+      "tn": 30,
+      "fn": 17,
+      "precision": 1.0,
+      "recall": 0.564,
+      "f1": 0.721,
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 0.436,
+      "elapsed_seconds": 0.004
+    },
+    {
+      "profile": "MEDIUM",
+      "tp": 38,
+      "fp": 0,
+      "tn": 30,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.974,
+      "f1": 0.987,
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 0.026,
+      "elapsed_seconds": 0.005
+    },
+    {
+      "profile": "HIGH",
+      "tp": 38,
+      "fp": 4,
+      "tn": 26,
+      "fn": 1,
+      "precision": 0.905,
+      "recall": 0.974,
+      "f1": 0.938,
+      "false_positive_rate": 0.133,
+      "false_negative_rate": 0.026,
+      "elapsed_seconds": 0.006
+    },
+    {
+      "profile": "STRICT",
+      "tp": 38,
+      "fp": 5,
+      "tn": 25,
+      "fn": 1,
+      "precision": 0.884,
+      "recall": 0.974,
+      "f1": 0.927,
+      "false_positive_rate": 0.167,
+      "false_negative_rate": 0.026,
+      "elapsed_seconds": 0.006
+    }
+  ],
+  "disagreements": {
+    "LOW": [
+      [
+        "FN",
+        "تو احمق هستی",
+        "direct insult"
+      ],
+      [
+        "FN",
+        "خفه شو دیگه",
+        "dismissive harassment"
+      ],
+      [
+        "FN",
+        "لعنت بهت",
+        "cursing at someone"
+      ],
+      [
+        "FN",
+        "این ک ص فت رو دیدی؟",
+        "separator obfuscation of کصفت"
+      ],
+      [
+        "FN",
+        "حشششری هستی",
+        "letter elongation"
+      ],
+      [
+        "FN",
+        "هرومزاده هستی",
+        "confusable typo ح→ه caught by fuzzy"
+      ],
+      [
+        "FN",
+        "حروممزاده",
+        "doubled-letter typo caught by fuzzy"
+      ],
+      [
+        "FN",
+        "چه دافی",
+        "objectifying slang"
+      ],
+      [
+        "FN",
+        "سکس بی‌سنسور می‌خوام",
+        "adult-content request"
+      ],
+      [
+        "FN",
+        "پورنوگرافی لینک بده",
+        "porn request"
+      ],
+      [
+        "FN",
+        "تو خنگی و نفهمی",
+        "two low-severity insults"
+      ],
+      [
+        "FN",
+        "عوضی مثل تو",
+        "insult"
+      ],
+      [
+        "FN",
+        "مفت‌خور مثل تو",
+        "insult with ZWNJ"
+      ],
+      [
+        "FN",
+        "بی‌ادب کجا رفتی",
+        "insult"
+      ],
+      [
+        "FN",
+        "تو کچلی",
+        "mild body-shaming; LOW severity but still abusive"
+      ],
+      [
+        "FN",
+        "فسقلی کوچولو",
+        "insult"
+      ],
+      [
+        "FN",
+        "ک0ص",
+        "KNOWN gap: digit-separated root is not currently matched (digits are word characters); counted as a false negative"
+      ]
+    ],
+    "MEDIUM": [
+      [
+        "FN",
+        "ک0ص",
+        "KNOWN gap: digit-separated root is not currently matched (digits are word characters); counted as a false negative"
+      ]
+    ],
+    "HIGH": [
+      [
+        "FP",
+        "اشغال فلسطین محکوم است",
+        "اشغال (occupation) != آشغال"
+      ],
+      [
+        "FP",
+        "معنی احمق در کتاب لغت چیست؟",
+        "educational/linguistic discussion"
+      ],
+      [
+        "FP",
+        "لطفا لعنت نگو",
+        "negated: asking someone NOT to curse"
+      ],
+      [
+        "FP",
+        "احمق نگو خواهش می‌کنم",
+        "negated usage after the term"
+      ],
+      [
+        "FN",
+        "ک0ص",
+        "KNOWN gap: digit-separated root is not currently matched (digits are word characters); counted as a false negative"
+      ]
+    ],
+    "STRICT": [
+      [
+        "FP",
+        "اشغال فلسطین محکوم است",
+        "اشغال (occupation) != آشغال"
+      ],
+      [
+        "FP",
+        "او گفت «احمق» و خندید",
+        "quoted usage: reporting someone else's word, flagged only by STRICT (by design)"
+      ],
+      [
+        "FP",
+        "معنی احمق در کتاب لغت چیست؟",
+        "educational/linguistic discussion"
+      ],
+      [
+        "FP",
+        "لطفا لعنت نگو",
+        "negated: asking someone NOT to curse"
+      ],
+      [
+        "FP",
+        "احمق نگو خواهش می‌کنم",
+        "negated usage after the term"
+      ],
+      [
+        "FN",
+        "ک0ص",
+        "KNOWN gap: digit-separated root is not currently matched (digits are word characters); counted as a false negative"
+      ]
+    ]
+  }
+}

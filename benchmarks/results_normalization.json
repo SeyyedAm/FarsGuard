@@ -1,0 +1,16 @@
+{
+  "python": "3.12.16",
+  "per_call_latency_us": {
+    "display_keep_zwnj": 36.7,
+    "matching_strip_zwnj": 36.8
+  },
+  "throughput_chars_per_second": {
+    "display_keep_zwnj": 4274170.0,
+    "matching_strip_zwnj": 4268630.0
+  },
+  "long_text": {
+    "chars": 52000,
+    "ms": 38.6,
+    "chars_per_second": 1345757.0
+  }
+}

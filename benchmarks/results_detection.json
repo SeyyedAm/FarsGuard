@@ -1,0 +1,30 @@
+{
+  "python": "3.12.16",
+  "engine_init_ms": 9.45,
+  "indexed_variants": 64,
+  "automaton_nodes": 248,
+  "fuzzy_indexed_terms": 42,
+  "latency_ms": {
+    "mean": 0.374,
+    "p50": 0.331,
+    "p95": 0.771,
+    "max": 0.994,
+    "messages": 300
+  },
+  "batch": {
+    "texts": 3000,
+    "elapsed_seconds": 1.173,
+    "throughput_texts_per_second": 2558.0,
+    "flagged": 1500
+  },
+  "memory_kib": {
+    "after_init": 317.0,
+    "peak_additional_during_300_analyses": 11.0
+  },
+  "long_text_lookup": {
+    "chars": 234600,
+    "ms": 1774.9,
+    "chars_per_second": 132179.0,
+    "matches": 200
+  }
+}

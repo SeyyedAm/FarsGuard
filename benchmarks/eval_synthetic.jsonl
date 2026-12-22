@@ -1,0 +1,69 @@
+{"text": "سلام خوبی؟", "label": 0, "note": "greeting"}
+{"text": "مگه میگم؟", "label": 0, "note": "false-positive trap: مگه contains گه"}
+{"text": "دیگه چی؟", "label": 0, "note": "false-positive trap: دیگه"}
+{"text": "تخم مرغ پختم برای صبحانه", "label": 0, "note": "تخم is a normal word"}
+{"text": "هیزم برای شومینه آوردم", "label": 0, "note": "false-positive trap: هیزم"}
+{"text": "کوسه ماهی توی آکواریوم بود", "label": 0, "note": "کوسه (shark) must not match کس/کص roots"}
+{"text": "آکسیژن کم داریم", "label": 0, "note": "آکسیژن contains کس embedded"}
+{"text": "شکسته نباشه!", "label": 0, "note": "شکسته contains کس embedded"}
+{"text": "این کلاس سخت است", "label": 0, "note": "کلاس"}
+{"text": "اشغال فلسطین محکوم است", "label": 0, "note": "اشغال (occupation) != آشغال"}
+{"text": "اسم من کسری است", "label": 0, "note": "KNOWN false positive: کسری is a first name; flagged by design trade-off on کس compounds"}
+{"text": "او گفت «احمق» و خندید", "label": 0, "note": "quoted usage: reporting someone else's word, flagged only by STRICT (by design)"}
+{"text": "معنی احمق در کتاب لغت چیست؟", "label": 0, "note": "educational/linguistic discussion"}
+{"text": "لطفا لعنت نگو", "label": 0, "note": "negated: asking someone NOT to curse"}
+{"text": "احمق نگو خواهش می‌کنم", "label": 0, "note": "negated usage after the term"}
+{"text": "سلام چطوری؟", "label": 0, "note": "greeting"}
+{"text": "جلسه فردا ساعت ده است", "label": 0, "note": "neutral work message"}
+{"text": "ممنون از راهنماییتون", "label": 0, "note": "polite thanks"}
+{"text": "این کتاب خوب بود", "label": 0, "note": "review, clean"}
+{"text": "everything is fine here", "label": 0, "note": "clean English"}
+{"text": "فایل رو دانلود کردم ممنون", "label": 0, "note": "neutral"}
+{"text": "he is a class act", "label": 0, "note": "English FP trap: class"}
+{"text": "شش ماه پیش رفتم شیراز", "label": 0, "note": "شش (six): doubled letter must survive normalization"}
+{"text": "خودکار قرمز داری؟", "label": 0, "note": "stationery"}
+{"text": "بازی اینتر میلان دیدی؟", "label": 0, "note": "football"}
+{"text": "با من قهر نکن لطفا", "label": 0, "note": "contains negation marker but no matches"}
+{"text": "امروز هوا خیلی گرم بود", "label": 0, "note": "small talk"}
+{"text": "پک سوییچ خریدم", "label": 0, "note": "پک + س adjacency"}
+{"text": "برو گمشو", "label": 0, "note": "mild dismissive, not in lexicon by design"}
+{"text": "الله اکبر", "label": 0, "note": "religious phrase; doubled ل must survive normalization"}
+{"text": "تو احمق هستی", "label": 1, "note": "direct insult"}
+{"text": "تو حرومزاده هستی", "label": 1, "note": "direct strong insult"}
+{"text": "این بیشرف دروغ گفت", "label": 1, "note": "joined variant without ZWNJ"}
+{"text": "چه کصفتی", "label": 1, "note": "critical root + suffix"}
+{"text": "جنده", "label": 1, "note": "explicit slur"}
+{"text": "گاییدمت دیگه", "label": 1, "note": "STEM inflection of گایید"}
+{"text": "ننت رو نشناخته؟", "label": 1, "note": "vulgar reference"}
+{"text": "ننتو کجا بودی؟", "label": 1, "note": "ننت + clitic و"}
+{"text": "جاکش کجایی", "label": 1, "note": "harassment"}
+{"text": "می‌کشمت دیگه", "label": 1, "note": "threat phrase (ZWNJ form)"}
+{"text": "نابودت می‌کنم", "label": 1, "note": "threat phrase"}
+{"text": "آشغال هستی", "label": 1, "note": "strong insult"}
+{"text": "حرامزاده‌ی بلاعاقبه", "label": 1, "note": "diacritic-free variant with ZWNJ suffix"}
+{"text": "خفه شو دیگه", "label": 1, "note": "dismissive harassment"}
+{"text": "لعنت بهت", "label": 1, "note": "cursing at someone"}
+{"text": "what the fuck", "label": 1, "note": "English profanity"}
+{"text": "fuck you too", "label": 1, "note": "English profanity"}
+{"text": "you bitch", "label": 1, "note": "English insult"}
+{"text": "همه گفتن nigger", "label": 1, "note": "racial slur in mixed language"}
+{"text": "این ک ص فت رو دیدی؟", "label": 1, "note": "separator obfuscation of کصفت"}
+{"text": "حشششری هستی", "label": 1, "note": "letter elongation"}
+{"text": "هرومزاده هستی", "label": 1, "note": "confusable typo ح→ه caught by fuzzy"}
+{"text": "حروممزاده", "label": 1, "note": "doubled-letter typo caught by fuzzy"}
+{"text": "چه دافی", "label": 1, "note": "objectifying slang"}
+{"text": "سکس بی‌سنسور می‌خوام", "label": 1, "note": "adult-content request"}
+{"text": "پورنوگرافی لینک بده", "label": 1, "note": "porn request"}
+{"text": "تو خنگی و نفهمی", "label": 1, "note": "two low-severity insults"}
+{"text": "عوضی مثل تو", "label": 1, "note": "insult"}
+{"text": "مفت‌خور مثل تو", "label": 1, "note": "insult with ZWNJ"}
+{"text": "بی‌ادب کجا رفتی", "label": 1, "note": "insult"}
+{"text": "عرب‌کش", "label": 1, "note": "hate speech phrase"}
+{"text": "fuckin liar", "label": 1, "note": "English STEM inflection"}
+{"text": "slut", "label": 1, "note": "English slur"}
+{"text": "تو کچلی", "label": 1, "note": "mild body-shaming; LOW severity but still abusive"}
+{"text": "فسقلی کوچولو", "label": 1, "note": "insult"}
+{"text": "ج/ن/د/ه رو نوشتن", "label": 1, "note": "letter-by-letter obfuscation caught by root pattern"}
+{"text": "کسکش", "label": 1, "note": "compound harassment term"}
+{"text": "کسفت همون بود", "label": 1, "note": "compound insult"}
+{"text": "ک0ص", "label": 1, "note": "KNOWN gap: digit-separated root is not currently matched (digits are word characters); counted as a false negative"}
