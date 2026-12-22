@@ -3,13 +3,13 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "FarsGuard"
+name = "farsguard"
 version = "0.1.0"
 description = "Advanced offline-first Persian text moderation and offensive language detection library"
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
-authors = [{ name = "FarsGuard developers" }]
+authors = [{ name = "farsguard developers" }]
 keywords = [
     "persian",
     "farsi",
@@ -37,7 +37,7 @@ classifiers = [
     "Topic :: Text Processing :: Linguistic",
     "Typing :: Typed",
 ]
-# FarsGuard is offline-first and dependency-free at runtime.
+# farsguard is offline-first and dependency-free at runtime.
 dependencies = []
 
 [project.optional-dependencies]
